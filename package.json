@@ -1,0 +1,20 @@
+{
+  "name": "dsh-workspace-bootstrap-v4",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Keeps every registered workspace (and the DS Bot workspace) carrying the profile's local plugins as links, and re-registers 无限五代 if its bundle entry disappears.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "id": "dsh-workspace-bootstrap",
+    "name": "工作区插件引导",
+    "version": "1.0.3",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
